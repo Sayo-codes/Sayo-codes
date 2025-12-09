@@ -1,4 +1,4 @@
-👋 Hi, I'm Samson Balogun
+  Hi, I'm Samson Balogun
 
 **Smart Contract Developer | DeFi Protocol Builder | Blockchain Engineer**
 
@@ -6,17 +6,17 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🔬 Currently building **MatchAMole Elite** - A pharmaceutical molecule discovery & investment platform
-- 💼 Working with **CurableLabs** on DeFi protocols for scientific research funding
-- 🌱 Specialized in **Solidity**, **Move**, and full-stack blockchain development
-- 📊 Experienced in **AMMs**, **Bonding Curves**, **Staking**, and **Tokenomics**
-- 🎯 Passionate about **DeSci** (Decentralized Science) and bridging Web3 with real-world impact
+-  Currently building **MatchAMole Elite** - A pharmaceutical molecule discovery & investment platform
+-  Working with **CurableLabs** on DeFi protocols for scientific research funding
+-  Specialized in **Solidity**, **Move**, and full-stack blockchain development
+-  Experienced in **AMMs**, **Bonding Curves**, **Staking**, and **Tokenomics**
+-  Passionate about **DeSci** (Decentralized Science) and bridging Web3 with real-world impact
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Smart Contracts
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
@@ -40,9 +40,9 @@
 
 ---
 
-## 🔥 Featured Projects
+##  Featured Projects
 
-### 🧬 MatchAMole Elite
+###  MatchAMole Elite
 **Pharmaceutical Molecule Discovery & Investment Platform**
 - Tinder-style swiping interface for molecule discovery
 - Real-time portfolio tracking and analytics
@@ -50,7 +50,7 @@
 - Full-stack responsive web app with glass morphism UI
 - **Tech:** JavaScript, HTML5, CSS3, LocalStorage API
 
-### 💰 CurableLabs DeFi Protocols
+###  CurableLabs DeFi Protocols
 **Complete DeFi Ecosystem for Scientific Research**
 - **ERC20 Token** - CURE token with minting, burning, and transfer controls
 - **Bonding Curve AMM** - Automated market maker for ANT tokens with dynamic pricing
@@ -58,7 +58,7 @@
 - **Tri-Lane Tokenomics** - Lab Credits, CURE tokens, and Sub-DAO distribution
 - **Tech:** Solidity, Hardhat, Ethers.js, Chai/Mocha
 
-### 🏆 ANT Scoring System (Aptos)
+###  ANT Scoring System (Aptos)
 **Algorithmic Network Triage for Research Proposals**
 - Move-based smart contract for decentralized research evaluation
 - Multi-dimensional scoring with 80% threshold qualification
@@ -67,7 +67,7 @@
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sayo-codes&show_icons=true&theme=radical)
 
@@ -75,16 +75,16 @@
 
 ---
 
-## 🎯 Current Focus
+##  Current Focus
 
-- 🔍 Deep-diving into **Compound V3**, **Aave V3**, and **Morpho Blue** codebases
-- 📚 Mastering **Foundry** for advanced smart contract testing
-- 🔐 Studying smart contract security and auditing best practices
-- 🏗️ Building production-ready DeFi protocols
+-  Deep-diving into **Compound V3**, **Aave V3**, and **Morpho Blue** codebases
+- Mastering **Foundry** for advanced smart contract testing
+-  Studying smart contract security and auditing best practices
+-  Building production-ready DeFi protocols
 
 ---
 
-## 💡 Core Competencies
+##  Core Competencies
 
 **Smart Contract Development:**
 - ERC20/ERC721 token standards
@@ -114,7 +114,7 @@
 
 ---
 
-## 📈 Activity
+## Activity
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Sayo-codes&theme=radical)
 
@@ -126,7 +126,7 @@
 
 ---
 
-**⚡ Fun Fact:** I went from zero blockchain knowledge to building complete DeFi protocols in just a few months through hands-on development!
+** Fun Fact:** I went from zero blockchain knowledge to building complete DeFi protocols in just a few months through hands-on development!
 
 ---
 
